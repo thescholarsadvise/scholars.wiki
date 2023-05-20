@@ -1,0 +1,2 @@
+# Scholars Advise Site Code Dump
+All the shapes and logos that are created and shared with github community will be live on the website [Scholars Advise](https://scholarsadvise.com/) feel free to check out and see for yourself the changes that take place on it.
